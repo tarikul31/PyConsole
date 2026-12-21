@@ -14,5 +14,8 @@ print(thislist)
 
 thislist = ["apple", "banana", "cherry"]
 tropical = ["mango", "pineapple", "papaya"]
+tropical2 = ["mango2", "pineapple2", "papaya2"]
 thislist.extend(tropical)
+thislist.extend(tropical2)
+
 print(thislist)
