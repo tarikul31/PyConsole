@@ -4,7 +4,7 @@ age = input("Enter your Age : ")
 print (name)
 print (age)
 print ("Hello Mr " + name)
-print ("Hello Mr {}, you are {} years old".format(name, age))
+print ("Hello Mr {}, you are {} years old .".format(name, age))
 
 
 
